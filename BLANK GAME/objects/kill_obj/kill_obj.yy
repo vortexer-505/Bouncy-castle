@@ -1,13 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"player",
+  "%Name":"kill_obj",
   "eventList":[],
   "managed":true,
-  "name":"player",
+  "name":"kill_obj",
   "overriddenProperties":[],
   "parent":{
-    "name":"BLANK GAME",
-    "path":"BLANK GAME.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -27,7 +27,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"kill_spr",
+    "path":"sprites/kill_spr/kill_spr.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

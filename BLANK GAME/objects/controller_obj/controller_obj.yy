@@ -9,8 +9,8 @@
   "name":"controller_obj",
   "overriddenProperties":[],
   "parent":{
-    "name":"BLANK GAME",
-    "path":"BLANK GAME.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"Placeholder",
-    "path":"sprites/Placeholder/Placeholder.yy",
+    "name":"Placeholder_spr",
+    "path":"sprites/Placeholder_spr/Placeholder_spr.yy",
   },
   "spriteMaskId":null,
   "visible":true,
