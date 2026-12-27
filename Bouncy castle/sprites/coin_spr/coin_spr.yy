@@ -1,10 +1,10 @@
 {
   "$GMSprite":"v2",
-  "%Name":"kill_spr",
+  "%Name":"coin_spr",
   "bboxMode":0,
-  "bbox_bottom":99,
+  "bbox_bottom":49,
   "bbox_left":0,
-  "bbox_right":99,
+  "bbox_right":49,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -19,12 +19,12 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":100,
+  "height":50,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"372e31b5-d07b-4456-bd18-f9160bc63afa","blendMode":0,"displayName":"default","isLocked":false,"name":"372e31b5-d07b-4456-bd18-f9160bc63afa","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"kill_spr",
+  "name":"coin_spr",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -36,7 +36,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"kill_spr",
+    "%Name":"coin_spr",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -60,7 +60,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"kill_spr",
+    "name":"coin_spr",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -72,16 +72,16 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"70b461d7-76f2-4e0b-8d4c-518196e7fe21","path":"sprites/kill_spr/kill_spr.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"70b461d7-76f2-4e0b-8d4c-518196e7fe21","path":"sprites/coin_spr/coin_spr.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"36c60219-a956-4e2f-ae7c-f0f1bf1b426a","IsCreationKey":false,"Key":0.0,"Length":7.5,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fe1e7081-e76a-4b7c-9c6d-9049a523b1dd","path":"sprites/kill_spr/kill_spr.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fe1e7081-e76a-4b7c-9c6d-9049a523b1dd","path":"sprites/coin_spr/coin_spr.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"3f3b029f-3f4a-410f-ba3d-e3a9df289b88","IsCreationKey":false,"Key":7.5,"Length":7.5,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a41628f9-1f1e-4857-b277-ab7d27fefd01","path":"sprites/kill_spr/kill_spr.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a41628f9-1f1e-4857-b277-ab7d27fefd01","path":"sprites/coin_spr/coin_spr.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"79068b48-4a6e-4466-ab6a-564dc20af67e","IsCreationKey":false,"Key":15.0,"Length":7.5,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"485c3429-c956-49fe-8b55-aae3afe5d75f","path":"sprites/kill_spr/kill_spr.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"485c3429-c956-49fe-8b55-aae3afe5d75f","path":"sprites/coin_spr/coin_spr.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"e456ea2b-6f3f-4a52-babb-90ebcb6c09d9","IsCreationKey":false,"Key":22.5,"Length":7.5,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
@@ -98,5 +98,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":100,
+  "width":50,
 }
