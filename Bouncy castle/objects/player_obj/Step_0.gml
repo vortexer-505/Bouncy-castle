@@ -1,3 +1,6 @@
+if (stop == 0)
+{
+
 if place_meeting(x + 4, y + 4, wall_obj)
 {
     
@@ -85,11 +88,11 @@ if keyboard_check(ord("D"))
 }
 
 
-if place_meeting(x, y, kill_obj)
+if place_meeting(x, y, Lava_obj)
 {
-
-	audio_play_sound(death_snd, 10, false, 5)
-	room_restart()
+	stop = 1
+	alarm[0] = room_speed * 5;
+	
 
 }
 
@@ -119,4 +122,4 @@ if place_meeting(x, y, saw_y_obj)
 
 }
 
-
+}

@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"kill_obj",
+  "%Name":"Lava_obj",
   "eventList":[],
   "managed":true,
-  "name":"kill_obj",
+  "name":"Lava_obj",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Placeholder_spr",
-    "path":"sprites/Placeholder_spr/Placeholder_spr.yy",
+    "name":"Lava_spr",
+    "path":"sprites/Lava_spr/Lava_spr.yy",
   },
   "spriteMaskId":null,
   "visible":true,

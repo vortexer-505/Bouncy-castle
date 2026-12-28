@@ -11,9 +11,9 @@
   "defaultScriptType":0,
   "Folders":[
     {"$GMFolder":"","%Name":"efects","folderPath":"folders/efects.yy","name":"efects","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"other_stuff","folderPath":"folders/other_stuff.yy","name":"other_stuff","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Levels","folderPath":"folders/Levels.yy","name":"Levels","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"other_stuff","folderPath":"folders/other_stuff.yy","name":"other_stuff","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[
@@ -34,7 +34,7 @@
     {"id":{"name":"gate_2_obj","path":"objects/gate_2_obj/gate_2_obj.yy",},},
     {"id":{"name":"gate_obj","path":"objects/gate_obj/gate_obj.yy",},},
     {"id":{"name":"gate_spawner_obj","path":"objects/gate_spawner_obj/gate_spawner_obj.yy",},},
-    {"id":{"name":"kill_obj","path":"objects/kill_obj/kill_obj.yy",},},
+    {"id":{"name":"Lava_obj","path":"objects/Lava_obj/Lava_obj.yy",},},
     {"id":{"name":"player_obj","path":"objects/player_obj/player_obj.yy",},},
     {"id":{"name":"saw_stopper_obj","path":"objects/saw_stopper_obj/saw_stopper_obj.yy",},},
     {"id":{"name":"saw_x_obj","path":"objects/saw_x_obj/saw_x_obj.yy",},},
@@ -57,6 +57,7 @@
     {"id":{"name":"coin_spr","path":"sprites/coin_spr/coin_spr.yy",},},
     {"id":{"name":"Emerald_coin_spr","path":"sprites/Emerald_coin_spr/Emerald_coin_spr.yy",},},
     {"id":{"name":"gate_spr","path":"sprites/gate_spr/gate_spr.yy",},},
+    {"id":{"name":"Lava_spr","path":"sprites/Lava_spr/Lava_spr.yy",},},
     {"id":{"name":"level_in_progress_spr","path":"sprites/level_in_progress_spr/level_in_progress_spr.yy",},},
     {"id":{"name":"Placeholder_spr","path":"sprites/Placeholder_spr/Placeholder_spr.yy",},},
     {"id":{"name":"player_spr","path":"sprites/player_spr/player_spr.yy",},},
